@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - [Tu Nombre]</title>
+  <style>
+    :root {
+      --color-primario: #4f46e5;
+      --color-secundario: #6366f1;
+      --gris: #f3f4f6;
+      --oscuro: #111827;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; background: white; color: var(--oscuro); }
+    header { background: var(--color-primario); color: white; padding: 3rem 1rem; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: .5rem; }
+    header p { font-size: 1.2rem; }
+    nav { margin-top: 1rem; }
+    nav a { margin: 0 10px; color: white; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 3rem 1rem; max-width: 1000px; margin: auto; }
+    section h2 { font-size: 2rem; color: var(--color-primario); margin-bottom: 1rem; text-align: center; }
+
+    #about p { text-align: center; font-size: 1.1rem; }
+
+    .proyectos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .proyecto { background: var(--gris); border-radius: 10px; padding: 1rem; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .proyecto h3 { color: var(--oscuro); margin-bottom: .5rem; }
+    .proyecto p { font-size: .95rem; margin-bottom: .5rem; }
+    .proyecto a { display: inline-block; margin-top: .5rem; background: var(--color-secundario); color: white; padding: .5rem 1rem; border-radius: 5px; text-decoration: none; }
+    .proyecto a:hover { background: var(--color-primario); }
+
+    .skills ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; }
+    .skills li { background: var(--gris); padding: .5rem 1rem; border-radius: 20px; font-weight: bold; }
+
+    #contact p, #contact a { text-align: center; display: block; margin: .3rem 0; font-size: 1.1rem; }
+
+    footer { background: var(--oscuro); color: white; text-align: center; padding: 1rem; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hola, soy Jose Clevel </h1>
+    <p>Desarrollador Web | Creando sitios modernos y responsivos</p>
+    <nav>
+      <a href="#about">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#skills">Habilidades</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>Sobre mí</h2>
+     <p>
+    Soy estudiante de DESAROLLO DE SOTFWARE con gran interés en el desarrollo web y la tecnología. 
+    Me apasiona transformar ideas en sitios web modernos, funcionales y atractivos, 
+    siempre cuidando los detalles de diseño y la experiencia del usuario. 
+  </p>
+  <p>
+    Aunque me encuentro en formación académica, ya he realizado proyectos reales como 
+    la creación de una página web para la presentación de una Reina de Fiestas, lo que 
+    me permitió aplicar mis conocimientos en HTML, CSS y JavaScript en un entorno práctico.
+  </p>
+  <p>
+    Me considero una persona creativa, autodidacta y comprometida con mi aprendizaje. 
+    Estoy constantemente explorando nuevas herramientas y buenas prácticas para mejorar 
+    mis habilidades, con el objetivo de convertirme en un desarrollador web completo 
+    capaz de aportar valor en equipos de trabajo y proyectos profesionales.
+  </p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="proyectos">
+      <div class="proyecto">
+        <h3>Página Web Reina de Fiestas</h3>
+        <p>Sitio web responsivo creado para un evento cultural, con galería de fotos, biografía y secciones interactivas.</p>
+        <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://reinadelcantonrioverde2025.netlify.app/" target="_blank">Ver proyecto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Habilidades</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contacto</h2>
+    <p>Email: <a href="cleveljl25@gmail.com">cleveljl25@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/cleveljl25-maker" target="_blank">github.com/cleveljl25</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Jose Luis Clevel Bueno - Portafolio</p>
+  </footer>
+</body>
+</html>
